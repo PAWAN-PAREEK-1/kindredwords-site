@@ -1,0 +1,59 @@
+# Kindred Words: Word Solitaire
+
+> Kindred Words is a free word association solitaire game for Android by Techbizzy. Every card is a word; you sort the words into their categories and clear the table, like card solitaire with a word puzzle twist.
+
+## Key facts
+
+- Platform: Android phones and tablets (Google Play). Price: free to download, with ads (never in the middle of a level) and optional purchases, including a one-time remove-ads purchase. No subscriptions.
+- Plays offline, with no internet needed.
+- 140 categories and 1,400 checked words in US English: food, animals, music, travel, holidays, sports, science and clever word groups.
+- No lives, no energy and no timers.
+- Every level is checked by a solver, so every level can be solved.
+- Daily Puzzle with a streak, boosters (Undo, Hint, Reveal) and a cozy cottage to light up chapter by chapter.
+- Tap a card to move it automatically, or drag it.
+
+## Get the app
+
+- [Kindred Words: Word Solitaire on Google Play](https://play.google.com/store/apps/details?id=com.techbizzy.kindredwords): free download for Android phones and tablets
+- Developer: Techbizzy, a solo indie studio (support@techbizzy.com). About: https://kindredwords-site.vercel.app/about
+
+## Main pages
+
+- [Home](https://kindredwords-site.vercel.app/): Word association solitaire: sort words into categories. No lives, no timers!
+- [How to Play Word Association Solitaire (Kindred Words)](https://kindredwords-site.vercel.app/how-to-play): How to play word association solitaire: category cards, shelves, columns and the deck, a worked example, and tips to clear every level with moves to spare.
+- [140 Word Categories with Word Lists (Kindred Words)](https://kindredwords-site.vercel.app/word-categories): 140 word categories with 10 words each: fruits, animals, instruments, sports, ways to cook and more. Great for word games, teaching and party games.
+- [Blog](https://kindredwords-site.vercel.app/blog): Word solitaire strategy, category puzzle tips and word game guides from the makers of Kindred Words.
+
+## Articles
+
+- [Best Offline Word Games for Android: 7 Types to Play Without Wi-Fi](https://kindredwords-site.vercel.app/blog/best-offline-word-games-android): The best kinds of word games to play offline on Android: word solitaire, crosswords, word search, anagram games, word ladders, grouping puzzles and spelling games, plus what to look for in an app.
+- [How to Get Better at Word Association and Category Puzzles](https://kindredwords-site.vercel.app/blog/get-better-at-word-association-puzzles): Simple ways to get faster at word association and category puzzles: think in types, look for double meanings, practice with category lists and build a habit with a daily puzzle.
+- [Word Solitaire Strategy: 9 Tips to Clear More Levels](https://kindredwords-site.vercel.app/blog/word-solitaire-strategy): How to get better at word solitaire: plan your shelves, use empty columns, save the deck, and avoid the moves that get you stuck. Practical tips for Kindred Words and similar games.
+
+## More from Techbizzy
+
+- [Parcel Post: Block Jam Puzzle](https://parcelpost-site.vercel.app/): Color block slide puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.parcelpost)
+- [Sprinkle Garden: Pixel Art](https://sprinklegarden-site.vercel.app/): Pixel art color puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.sprinklegarden)
+- [Tile Getaway: Tile Match Game](https://tilegetaway-site.vercel.app/): Triple tile match puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.tilegetaway)
+- [Spades Backyard: Card Game](https://spadesbackyard-site.vercel.app/): Classic Spades card game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.spadesbackyard)
+- [Farkle Inn: Zilch Dice Game](https://farkleinn-site.vercel.app/): Farkle dice game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.farkleinn)
+- [Planefold: Arrow Puzzle Escape](https://planefold-site.vercel.app/): Arrow escape puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.planefold)
+- [Starsetter: Star Battle Queens](https://starsetter-site.vercel.app/): Star Battle logic puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.starsetter)
+- [Skat Lounge: Skat Card Game](https://skatlounge-site.vercel.app/): Skat card game (German), free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.skatlounge)
+- [MotorKin: Car Maintenance Log](https://motorkin-site.vercel.app/): Car maintenance log, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.motorkin)
+
+## Questions and answers
+
+- What is word solitaire? Word solitaire is a card solitaire where every card is a word instead of a suit and number. You sort the words into their categories, such as Fruits or Things with wings, to clear the table.
+- How do you play Kindred Words? Put a category card on an empty shelf, then send every word of that category to it. Stack words of the same category in the columns to uncover hidden cards, draw from the deck when needed, and clear all categories before you run out of moves.
+- Is Kindred Words free? Yes. Kindred Words is free to download. It shows ads, but never in the middle of a level, and you can remove ads with a one-time purchase. There are no subscriptions.
+- Does Kindred Words work offline? Yes. Kindred Words plays offline with no internet connection needed.
+- Does Kindred Words have lives or a timer? No. There are no lives, no energy and no timers, so you can play as many levels as you like at your own pace.
+- Can every level be solved? Yes. Every level in Kindred Words is checked by a solver, so every level can be solved.
+- How many word categories are there? Kindred Words has 140 categories with 10 words each, 1,400 words in total, from food and animals to music, travel, sports and science.
+- Is there a daily word puzzle? Yes. Kindred Words has a Daily Puzzle with a new deal every day, so you can keep a streak going.
+
+## Optional
+
+- [Privacy policy](https://kindredwords-site.vercel.app/privacy)
+- [Terms](https://kindredwords-site.vercel.app/terms)

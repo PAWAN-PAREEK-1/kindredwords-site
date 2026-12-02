@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://kindredwords-site.vercel.app/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://kindredwords-site.vercel.app/how-to-play</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://kindredwords-site.vercel.app/word-categories</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://kindredwords-site.vercel.app/privacy</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://kindredwords-site.vercel.app/terms</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://kindredwords-site.vercel.app/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://kindredwords-site.vercel.app/how-to-play</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://kindredwords-site.vercel.app/word-categories</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://kindredwords-site.vercel.app/blog</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://kindredwords-site.vercel.app/blog/best-offline-word-games-android</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://kindredwords-site.vercel.app/blog/get-better-at-word-association-puzzles</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://kindredwords-site.vercel.app/blog/word-solitaire-strategy</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://kindredwords-site.vercel.app/about</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://kindredwords-site.vercel.app/privacy</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://kindredwords-site.vercel.app/terms</loc><lastmod>2026-11-21</lastmod></url>
 </urlset>
