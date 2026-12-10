@@ -33,13 +33,15 @@
 ## More from Techbizzy
 
 - [Parcel Post: Block Jam Puzzle](https://parcelpost-site.vercel.app/): Color block slide puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.parcelpost)
-- [Sprinkle Garden: Pixel Art](https://sprinklegarden-site.vercel.app/): Pixel art color puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.sprinklegarden)
-- [Tile Getaway: Tile Match Game](https://tilegetaway-site.vercel.app/): Triple tile match puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.tilegetaway)
+- [Sprinkle Garden: Pixel Puzzle](https://sprinklegarden-site.vercel.app/): Pixel art color puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.sprinklegarden)
+- [Tile Getaway: Triple Tile Game](https://tilegetaway-site.vercel.app/): Triple tile match puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.tilegetaway)
 - [Spades Backyard: Card Game](https://spadesbackyard-site.vercel.app/): Classic Spades card game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.spadesbackyard)
 - [Farkle Inn: Zilch Dice Game](https://farkleinn-site.vercel.app/): Farkle dice game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.farkleinn)
 - [Planefold: Arrow Puzzle Escape](https://planefold-site.vercel.app/): Arrow escape puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.planefold)
 - [Starsetter: Star Battle Queens](https://starsetter-site.vercel.app/): Star Battle logic puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.starsetter)
-- [Skat Lounge: Skat Card Game](https://skatlounge-site.vercel.app/): Skat card game (German), free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.skatlounge)
+- [Porch Canasta: Hand and Foot](https://porchcanasta-site.vercel.app/): Hand and Foot canasta, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.porchcanasta)
+- [Kitty Mixer: Cat Water Sort](https://kittymixer-site.vercel.app/): Color mixing sort puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.kittymixer)
+- [Skat Lounge: Play Skat Offline](https://skatlounge-site.vercel.app/): Skat card game (German), free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.skatlounge)
 - [MotorKin: Car Maintenance Log](https://motorkin-site.vercel.app/): Car maintenance log, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.motorkin)
 
 ## Questions and answers
